@@ -5,10 +5,10 @@
 
 <section>
   <div class="wrapper">
-    
-     <h2 id="recent-projects">Recent portfolio projects</h2>
 
-   
+    <h2 id="recent-projects">Recent portfolio projects</h2>
+
+
 
 
 
@@ -27,38 +27,37 @@
 
       <div class="portfolio-project-card">
 
-      
+
 
         {{ $coverImage := .Resources.Get "./logo.svg" }}
         {{ if $coverImage }}
 
         <div class="portfolio-cover" id="{{ .Title }}">
-          {{/*  <p class="portfolio-cover-pill">{{ .Params.project_type }}</p>  */}}
-          <img src="{{ $coverImage.RelPermalink }}"
-          />
+          {{/* <p class="portfolio-cover-pill">{{ .Params.project_type }}</p> */}}
+          <img src="{{ $coverImage.RelPermalink }}" />
 
           {{ end }}
         </div>
         <div class="portfolio-body">
-        <div class="portfolio-text">
-          
-          <h3 class="h3-card-title">{{ .Description }}</h3>
-      
-          <p>{{ .Params.meta_description }}</p>
-       
+          <div class="portfolio-text">
 
-             
+            <h3 class="h3-card-title">{{ .Description }}</h3>
 
-        
-    
+            <p>{{ .Params.meta_description }}</p>
 
 
-        </div>
-        <div class="portfolio-button">
-         <a href="{{ .RelPermalink }}">
-                <img src="/icons/arrow-forward.svg" />
-              </a>
-        </div>
+
+
+
+
+
+
+          </div>
+          <div class="portfolio-button">
+            <a href="{{ .RelPermalink }}">
+              <img src="/icons/arrow-forward.svg" />
+            </a>
+          </div>
         </div>
       </div>
       {{ end }}

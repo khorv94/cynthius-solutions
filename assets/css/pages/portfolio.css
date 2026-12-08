@@ -1,3 +1,37 @@
+.wrapper#portfolio-hero {
+text-align: left;
+padding-top: 60px;
+padding-bottom: 44px;
+}
+
+#portfolio-hero-text {
+
+
+  margin-bottom: 30px;
+}
+
+#portfolio-hero-text p {
+  padding-top: 12px;
+
+}
+
+#portfolio-arrow-down button {
+  margin-right: auto;
+}
+
+#recent-projects {
+  padding-top: 40px;
+  padding-bottom: 24px;
+}
+
+
+#portfolio-projects {
+display: flex;
+flex-direction: column;
+gap: 32px;
+}
+
+@media screen and (min-width: 768px) {
 section#portfolio-hero .wrapper {
 text-align: center;
 padding-top: 140px;
@@ -25,13 +59,11 @@ padding-bottom: 128px;
   padding-bottom: 60px;
 }
 
-
-#portfolio-projects {
-display: flex;
-flex-direction: column;
+.wrapper#portfolio-projects {
+  padding-top: 100px;
+  padding-bottom: 100px;
 }
 
-@media screen and (min-width: 768px) {
 #portfolio-projects {
 display: grid;
 grid-template-columns: 1fr 1fr;
