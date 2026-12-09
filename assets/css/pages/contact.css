@@ -2,9 +2,9 @@
 
 #contact {
 display: flex;
-flex-direction: row;
-margin-top: 100px;
-margin-bottom: 100px;
+flex-direction: column;
+margin-top: 40px;
+margin-bottom: 40px;
 
 }
 
@@ -15,8 +15,6 @@ display: flex;
 flex-direction: column;
 justify-content: center;
 align-items: center;
-
-padding: 32px;
 }
 
 #contact-text {
@@ -43,7 +41,7 @@ margin-right: 16px;
 
 
 #contact-form {
-margin: 32px;
+
 padding: 32px;
 flex: 1;
 display: flex;
@@ -113,11 +111,12 @@ margin-bottom: 18px;
 }
 
 #contact-form-bottom {
-display: grid;
-grid-template-columns: 1fr 1fr;
-margin-top: 32px;
-margin-bottom: 32px;
-gap: 18px;
+margin-top: 18px;
+margin-bottom: 18px;
+}
+
+#contact-form-bottom > div {
+margin-bottom: 18px;
 }
 
 #contact-form-top > div > input#name {
@@ -174,10 +173,63 @@ resize: none;
 }
 
 
+
+@media screen and (min-width: 768px) {
+
+
+
+
+#contact {
+display: flex;
+flex-direction: row;
+margin-top: 100px;
+margin-bottom: 100px;
+
+}
+
+#contact-content {
+flex: 1;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
+padding: 32px;
+}
+
+#contact-form {
+margin: 32px;
+padding: 32px;
+flex: 1;
+display: flex;
+flex-direction: column;
+border-radius: 30px;
+border: 1px solid rgba(255, 255, 255, 0.10);
+background: rgba(255, 255, 255, 0.04);
+box-shadow: 0 0 45px 0 rgba(0, 0, 0, 0.10);
+backdrop-filter: blur(42px);
+}
+
+#contact-form-bottom {
+display: grid;
+grid-template-columns: 1fr 1fr;
+margin-top: 32px;
+margin-bottom: 32px;
+gap: 18px;
+}
+
+#contact-form-bottom > div {
+margin-bottom: 0px;
+}
+
+}
+
+
 /* FAQ SECTION  */
 
 .wrapper#faq {
-padding-bottom: 100px;
+padding-bottom: 40px;
+padding-top: 40px;
 }
 
 #contact-faq {
@@ -186,14 +238,14 @@ flex-direction: column;
 }
 
 #contact-faq-text {
-text-align: center;
-margin-bottom: 50px;
-padding-top: 100px;
+text-align: left;
+margin-bottom: 32px;
+
 }
 
 #contact-faq-text-body {
-max-width: 80%;
-margin: auto;
+
+
 }
 
 .collapsible {
@@ -271,10 +323,21 @@ margin-left: auto;
 
 @media screen and (min-width: 768px) {
 
+.wrapper#faq {
+padding-bottom: 100px;
+padding-top: 100px;
+}
 
+#contact-faq-text {
+text-align: center;
+margin-bottom: 50px;
 
+}
 
-
+#contact-faq-text-body {
+max-width: 80%;
+margin: auto;
+}
 
 
 
