@@ -81,11 +81,12 @@
 
 
     </div>
+    <hr>
 
 </section>
 
 <section>
-  <div class="wrapper">
+  <div class="wrapper" id="blog-related-posts">
     <div>
       <h2 id="related-h2">Related Articles</h2>
     </div>
@@ -98,11 +99,11 @@
         {{ if $relatedImage }}
 
         {{ $relatedWebP := $relatedImage.Resize "400x260 webp q85" }}
-        {{ $relatedWebPSmall := $relatedImage.Resize "270x200 webp q85" }}
+        {{ $relatedWebPSmall := $relatedImage.Resize "320x webp q85" }}
         <div class="related-post-cover">
           <img src="{{ $relatedWebP.RelPermalink }}"
-            srcset="{{ $relatedWebPSmall.RelPermalink }} 270w, {{ $relatedWebP.RelPermalink }} 400w"
-            sizes="(width <= 768px) 270px, 400px" alt="" class="" loading="eager" fetchpriority="high" />
+            srcset="{{ $relatedWebPSmall.RelPermalink }} 320w, {{ $relatedWebP.RelPermalink }} 400w"
+            sizes="(width <= 768px) 320px, 400px" alt="" class="" loading="eager" fetchpriority="high" />
 
           {{ else }}
 
