@@ -4,24 +4,48 @@
 
 function showMobileMenu(){
     console.log('toggleMenu flex');
-    const mobilemenu = document.querySelector('.mobile-menu')
-    mobilemenu.style.cssText = `
+    const mobileMenu = document.querySelector('.mobile-menu')
+    mobileMenu.style.cssText = `
         
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center; 
         gap: 12px;
-        padding-top: 24px;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    
+  background: rgba(255, 255, 255, 0.05); 
+  
+
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+        `;
+    const heroSection = document.querySelector('.hero')
+    heroSection.style.cssText = `
+        
+        
+        padding-top: 290px;
     
         `;
-
     
 }
 function hideMobileMenu(){
     console.log('toggleMenu none');
     const mobilemenu = document.querySelector('.mobile-menu')
     mobilemenu.style.cssText = 'none'
+    
+    const heroSection = document.querySelector('.hero')
+    heroSection.style.cssText = `
+        
+        
+        padding-top: 70px;
+    
+        `;
 }
 
 </script> 

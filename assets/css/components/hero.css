@@ -1,0 +1,49 @@
+
+section.hero {
+height: max-content;
+min-height: 250px;
+padding-top: 70px;
+background-color: #000000CC;
+background-image: url("static/images/pages/hero-bg-mobile.png");
+background-size: cover;
+background-repeat: no-repeat;
+}
+
+section.hero#short {
+height: 500px;
+text-align: center;
+}
+
+section.hero#extra-short {
+height: 250px;
+text-align: center;
+}
+
+
+/* (Medium) */
+@media screen and (min-width: 768px) {
+
+section.hero {
+background-image: url("static/images/pages/hero-bg.png");
+background-size: cover;
+background-repeat: no-repeat;
+}
+
+
+
+}
+
+/* (Medium) */
+@media screen and (min-width: 1440px) {
+
+section.hero {
+background-image: url("static/images/pages/hero-bg-large.png");
+background-size: cover;
+background-repeat: no-repeat;
+}
+
+
+
+}
+
+
