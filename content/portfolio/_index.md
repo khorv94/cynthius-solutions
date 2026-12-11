@@ -1,5 +1,6 @@
 +++
-title = 'Portfolio'
+title = 'Website Design Project Portfolio'
+description = 'Check out the latest website projects from our advanced web design and development agency at Cynthius Solutions, including for content creators and SMEs.'
 date = 2026-07-21T08:00:00-07:00
 draft = false
 layout = 'portfolio'

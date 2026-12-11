@@ -1,5 +1,6 @@
 +++
-title = 'Contact'
+title = 'Contact the Professional Web Design Team at Cynthius Solutions'
+description = 'Get your questions answered and book a consultation with the leading web design and development agency'
 date = 2026-07-21T08:00:00-07:00
 draft = false
 layout = 'contact'

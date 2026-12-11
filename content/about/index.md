@@ -1,10 +1,7 @@
 +++
-title = 'About'
+title = 'Learn More About the Leading Web Design Agency Cynthius Solutions'
+description = 'Want to learn more about the web design and development skills, offerings, and integrations from Cynthius Solutions? Check out our background.'
 date = 2026-07-21T08:00:00-07:00
 draft = false
 layout = 'about'
 +++
-
-Aboutus Laborum voluptate pariatur ex culpa magna nostrud est incididunt fugiat
-pariatur do dolor ipsum enim. Consequat tempor do dolor eu. Non id id anim anim
-excepteur excepteur pariatur nostrud qui irure ullamco.
