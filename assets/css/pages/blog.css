@@ -154,6 +154,7 @@ section#blog-post-hero {
 .wrapper#blog-post {
 
 padding-top: 40px;
+padding-bottom: 40px;
 }
 
 .wrapper#blog-post h2 {
@@ -350,7 +351,8 @@ section#blog-post-hero {
 }
 
 .wrapper#blog-post {
-padding-top: 60px;
+padding-top: 80px;
+padding-bottom: 80px;
 }
 
 
