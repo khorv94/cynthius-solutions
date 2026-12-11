@@ -4,7 +4,7 @@ height: max-content;
 min-height: 250px;
 padding-top: 70px;
 background-color: #000000CC;
-background-image: url("static/images/pages/hero-bg-mobile.png");
+background-image: url("static/images/hero-bg-mobile.webp");
 background-size: cover;
 background-repeat: no-repeat;
 }
@@ -24,7 +24,7 @@ text-align: center;
 @media screen and (min-width: 768px) {
 
 section.hero {
-background-image: url("static/images/pages/hero-bg.png");
+background-image: url("static/images/hero-bg.webp");
 background-size: cover;
 background-repeat: no-repeat;
 }
@@ -37,7 +37,7 @@ background-repeat: no-repeat;
 @media screen and (min-width: 1440px) {
 
 section.hero {
-background-image: url("static/images/pages/hero-bg-large.png");
+background-image: url("static/images/hero-bg-large.webp");
 background-size: cover;
 background-repeat: no-repeat;
 }

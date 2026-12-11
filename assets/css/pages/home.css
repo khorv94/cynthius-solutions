@@ -343,7 +343,7 @@ display: block;
 
 
 section#services {
-background-image: url("static/decor-ellipse.svg");
+background-image: url("static/decor-ellipse.webp");
 background-repeat: no-repeat;
 background-position: bottom;
 background-size: cover;
@@ -458,7 +458,7 @@ margin-bottom: 60px;
 
 section#testimonials {
 background-color: #000000CC;
-background-image: url("static/images/pages/testimonials-bg.png");
+background-image: url("static/images/pages/testimonials-bg.webp");
 background-size: cover;
 background-repeat: no-repeat;
 
